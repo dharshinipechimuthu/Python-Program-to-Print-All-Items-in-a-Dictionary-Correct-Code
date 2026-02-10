@@ -1,1 +1,14 @@
 # Python-Program-to-Print-All-Items-in-a-Dictionary-Correct-Code
+phone_book = {
+    'John': ['8592970000', 'john@xyzmail.com'],
+    'Bob': ['7994880000', 'bob@xyzmail.com'],
+    'Tom': ['9749552647', 'tom@xyzmail.com']
+}
+
+for k, v in phone_book.items():
+    print(k, ":", v)
+
+Output:
+John : ['8592970000', 'john@xyzmail.com']
+Bob : ['7994880000', 'bob@xyzmail.com']
+Tom : ['9749552647', 'tom@xyzmail.com']
